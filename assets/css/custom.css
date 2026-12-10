@@ -104,6 +104,29 @@ section.wide-content {
     line-height: 1.65;
 }
 
+/* Demo GIF between the intro and the table: same height on both pages, centered */
+.wide-content .page-figure {
+    margin: 18px auto 24px;
+    text-align: center;
+}
+
+.wide-content .page-figure img {
+    display: inline-block;
+    height: 340px;
+    width: auto;
+    max-width: 100%;
+    border: 1px solid #e3e6ea;
+    border-radius: 12px;
+    background: #fafbfc;
+}
+
+@media screen and (max-width: 560px) {
+    .wide-content .page-figure img {
+        height: auto;
+        width: 100%;
+    }
+}
+
 .wide-footer {
     width: 100%;
     float: none;

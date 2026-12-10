@@ -6,7 +6,11 @@ Thanks for visiting my page. I am an M.Sc. Computer Science student at [Universi
 #### Projects
 <a class="project-card" href="{% link awesome-market-agents.md %}">
 <span class="project-card-title">Awesome Market Agents</span>
-<span class="project-card-meta">A curated, maintained table of AI agents for markets, trading and investment research &middot; updated {{ site.time | date: "%b %-d, %Y" }}</span>
+<span class="project-card-meta">AI agents for markets, trading and investment research &middot; updated {{ site.time | date: "%b %-d, %Y" }}</span>
+</a>
+<a class="project-card" href="{% link awesome-market-skills.md %}">
+<span class="project-card-title">Awesome Market Skills</span>
+<span class="project-card-meta">AI agent skills for markets, trading and investment research &middot; updated {{ site.time | date: "%b %-d, %Y" }}</span>
 </a>
 
 #### Experience
