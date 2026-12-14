@@ -3,7 +3,7 @@ layout: default
 ---
 Thanks for visiting my page. I am an M.Sc. Computer Science student at [Universität Paderborn](https://www.uni-paderborn.de/en/), interested in agentic harness design, RAG, and AI agents for stock markets. I previously fine-tuned LLMs for autonomous UAV navigation at the Automatic Control Group @UPB and worked on generative-AI investment research at TickrBit. I am also building [Relativity](https://github.com/relativityAI/relativity-markets), my ongoing project on AI tools for stock investing.
 
-#### Projects
+#### Resources
 <a class="project-card" href="{% link awesome-market-agents.md %}">
 <span class="project-card-title">Awesome Market Agents</span>
 <span class="project-card-meta">AI agents for markets, trading and investment research &middot; updated {{ site.time | date: "%b %-d, %Y" }}</span>
@@ -11,6 +11,10 @@ Thanks for visiting my page. I am an M.Sc. Computer Science student at [Universi
 <a class="project-card" href="{% link awesome-market-skills.md %}">
 <span class="project-card-title">Awesome Market Skills</span>
 <span class="project-card-meta">AI agent skills for markets, trading and investment research &middot; updated {{ site.time | date: "%b %-d, %Y" }}</span>
+</a>
+<a class="project-card" href="{% link agentic-portfolios.md %}">
+<span class="project-card-title">Agentic Portfolios</span>
+<span class="project-card-meta">Agentic portfolio tools for markets and investing &middot; updated {{ site.time | date: "%b %-d, %Y" }}</span>
 </a>
 
 #### Experience
