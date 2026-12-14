@@ -3,6 +3,18 @@ layout: default
 ---
 Thanks for visiting my page. I am an M.Sc. Computer Science student at [Universität Paderborn](https://www.uni-paderborn.de/en/), interested in agentic harness design, RAG, and AI agents for stock markets. I previously fine-tuned LLMs for autonomous UAV navigation at the Automatic Control Group @UPB and worked on generative-AI investment research at TickrBit. I am also building [Relativity](https://github.com/relativityAI/relativity-markets), my ongoing project on AI tools for stock investing.
 
+#### Projects
+<a class="project-card" href="https://github.com/relativityAI/relativity-markets" target="_blank" rel="noopener">
+<img src="{{ '/assets/images/relativity-header.svg' | relative_url }}" alt="Relativity Markets" width="1200" height="300" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;border-radius:6px;margin-bottom:10px;">
+<span class="project-card-title">Relativity Markets</span>
+<span class="project-card-meta">An agent-first stock market research and monitoring platform</span>
+</a>
+<a class="project-card" href="https://github.com/relativityAI/relativity-hub" target="_blank" rel="noopener">
+<img src="{{ '/assets/images/relativity-hub-banner.svg' | relative_url }}" alt="Relativity Hub" width="1200" height="300" loading="lazy" decoding="async" style="width:100%;height:auto;display:block;border-radius:6px;margin-bottom:10px;">
+<span class="project-card-title">Relativity Hub</span>
+<span class="project-card-meta">A curation of finance &amp; trading agent skills supported by Relativity Markets</span>
+</a>
+
 #### Resources
 <a class="project-card" href="{% link awesome-market-agents.md %}">
 <span class="project-card-title">Awesome Market Agents</span>
