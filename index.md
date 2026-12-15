@@ -28,6 +28,10 @@ Thanks for visiting my page. I am an M.Sc. Computer Science student at [Universi
 <span class="project-card-title">Agentic Portfolios</span>
 <span class="project-card-meta">Agentic portfolio tools for markets and investing &middot; updated {{ site.time | date: "%b %-d, %Y" }}</span>
 </a>
+<a class="project-card" href="{% link yc-asset-management-startups.md %}">
+<span class="project-card-title">Y Combinator - Asset Management Startups</span>
+<span class="project-card-meta">Y Combinator startups building in asset management &middot; updated {{ site.time | date: "%b %-d, %Y" }}</span>
+</a>
 
 <h4 data-icon="experience">Experience</h4>
 - **Student Research Assistant, Automatic Control Group @UPB** <span class="list-note">Jun – Oct 2026 · Fine-tuned LLMs to generate reward functions for RL-based autonomous UAV navigation, and built an internal course tool for calculating and visualizing linear and nonlinear control systems.</span>
